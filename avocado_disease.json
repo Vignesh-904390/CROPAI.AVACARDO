@@ -1,0 +1,363 @@
+{
+  "Algal_Leaf_Spot": {
+    "type": "fungal-algal disease",
+    "fertilizer": "Apply potassium-rich fertilizer and maintain balanced nutrients",
+    "water": "Avoid water stagnation; provide moderate irrigation",
+    "medicine": [
+      "Copper oxychloride 2g/L spray",
+      "Bordeaux mixture 1% foliar spray"
+    ],
+    "organic_medicine": [
+      "Neem oil 30ml/L",
+      "Trichoderma foliar spray 5g/L"
+    ],
+    "prevention": "Improve drainage, prune infected branches, avoid overhead irrigation.",
+    "பெயர்": "ஆல்கல் இலைப் புள்ளி நோய்",
+    "வகை": "பூஞ்சை-ஆல்கே நோய்",
+    "உரம்": "பொட்டாசியம் அதிகம் உள்ள சமநிலை உரம்",
+    "நீர்": "நீர் தேங்காமல் மிதமான நீர் வழங்கவும்",
+    "மருந்து": [
+      "காப்பர் ஆக்ஸிகுளோரைடு 2g/L",
+      "போர்டோ கலவை 1%"
+    ],
+    "கரிம மருந்து": [
+      "வேப்பெண்ணெய் 30ml/L",
+      "ட்ரைக்கோடெர்மா 5g/L"
+    ],
+    "தடுப்பு முறைகள்": "நீர் வடிகால் மேம்படுத்தவும்; பாதிக்கப்பட்ட கிளைகளை வெட்டி அகற்றவும்."
+  },
+
+  "Anthracnose": {
+    "type": "fungal disease",
+    "fertilizer": "Use potassium, calcium and micronutrient-rich fertilization",
+    "water": "Avoid wet leaves; irrigate at soil level",
+    "medicine": [
+      "Carbendazim 1g/L",
+      "Mancozeb 2.5g/L",
+      "Azoxystrobin 1ml/L"
+    ],
+    "organic_medicine": [
+      "Neem oil 25ml/L",
+      "Garlic extract 40ml/L"
+    ],
+    "prevention": "Prune crowded canopy, improve airflow, harvest fruits carefully.",
+    "பெயர்": "ஆன்த்ராக்னோஸ்",
+    "வகை": "பூஞ்சை நோய்",
+    "உரம்": "பொட்டாசியம், கால்சியம் மற்றும் நுண்ணூட்டச்சத்து அதிகம் உள்ள உரம்",
+    "நீர்": "இலைகள் நனையாமல் தரைநிலைக் கீழ் நீர் வழங்கவும்",
+    "மருந்து": [
+      "கார்பென்டாஜிம் 1g/L",
+      "மான்கோசெப் 2.5g/L",
+      "அசாக்ஸிஸ்ட்ரோபின் 1ml/L"
+    ],
+    "கரிம மருந்து": [
+      "வேப்பெண்ணெய் 25ml/L",
+      "வெள்ளைப்பூண்டு சாறு 40ml/L"
+    ],
+    "தடுப்பு முறைகள்": "கிளைச்சரிவு குறைக்கவும்; காற்றோட்டம் மேம்படுத்தவும்."
+  },
+
+  "Armillaria_Root_Rot": {
+    "type": "fungal root disease",
+    "fertilizer": "Apply organic compost and phosphorus-rich fertilizers",
+    "water": "Avoid over-irrigation; maintain well-drained soil",
+    "medicine": [
+      "Copper oxychloride soil drench 3g/L",
+      "No highly effective chemical cure"
+    ],
+    "organic_medicine": [
+      "Trichoderma soil application 10g/kg soil",
+      "Neem cake 200kg/acre"
+    ],
+    "prevention": "Remove infected roots, avoid planting in infected soil.",
+    "பெயர்": "ஆர்மில்லேரியா வேர் அழுகை",
+    "வகை": "வேர் பூஞ்சை நோய்",
+    "உரம்": "கரிமக் கம்போஸ்ட் + பாஸ்பரஸ் அதிகம் உள்ள உரம்",
+    "நீர்": "அதிக நீரைத் தவிர்க்கவும்; மண் வடிகால் மேம்படுத்தவும்",
+    "மருந்து": [
+      "காப்பர் ஆக்ஸிகுளோரைடு 3g/L",
+      "சரியான மருந்து இல்லை"
+    ],
+    "கரிம மருந்து": [
+      "ட்ரைக்கோடெர்மா 10g/kg",
+      "வேப்ப கேக் 200kg/acre"
+    ],
+    "தடுப்பு முறைகள்": "பாதிக்கப்பட்ட வேர்களை அகற்றவும்; அதே மண்ணில் மீண்டும் நடவு செய்ய வேண்டாம்."
+  },
+
+  "Black_Streak_Disease": {
+    "type": "fungal disease",
+    "fertilizer": "Apply nitrogen–potassium balanced fertilizer",
+    "water": "Avoid moisture on foliage",
+    "medicine": [
+      "Propiconazole 1ml/L",
+      "Tebuconazole 1ml/L"
+    ],
+    "organic_medicine": [
+      "Neem oil 30ml/L",
+      "Cow dung filtrate spray"
+    ],
+    "prevention": "Prune branches to reduce humidity, maintain proper spacing.",
+    "பெயர்": "கருப்பு கீற்று நோய்",
+    "வகை": "பூஞ்சை நோய்",
+    "உரம்": "நைட்ரஜன்–பொட்டாசியம் சமநிலை உரம்",
+    "நீர்": "இலைகளில் நீர் சுமை தவிர்க்கவும்",
+    "மருந்து": [
+      "ப்ரோபிகோனாசோல் 1ml/L",
+      "டெபூகோனாசோல் 1ml/L"
+    ],
+    "கரிம மருந்து": [
+      "வேப்பெண்ணெய் 30ml/L",
+      "பசும்பாலாட்டி வடிகட்டி தெளிப்பு"
+    ],
+    "தடுப்பு முறைகள்": "கிளைகளை வெட்டி காற்றோட்டம் அதிகரிக்கவும்."
+  },
+
+  "Cercospora_Spot": {
+    "type": "fungal disease",
+    "fertilizer": "Use potassium & silicon for leaf strengthening",
+    "water": "Avoid wet foliage; provide drip irrigation",
+    "medicine": [
+      "Mancozeb 2.5g/L",
+      "Copper hydroxide 2g/L"
+    ],
+    "organic_medicine": [
+      "Neem oil 25ml/L",
+      "Trichoderma spray 5g/L"
+    ],
+    "prevention": "Remove infected leaves and improve airflow.",
+    "பெயர்": "செர்கோஸ்போரா இலைப்புள்ளி",
+    "வகை": "பூஞ்சை நோய்",
+    "உரம்": "பொட்டாசியம் + சிலிகான்",
+    "நீர்": "இலைகள் நனையாமல் ட்ரிப் நீர்ப்பாய்ச்சி",
+    "மருந்து": [
+      "மான்கோசெப் 2.5g/L",
+      "காப்பர் ஹைட்ராக்சைடு 2g/L"
+    ],
+    "கரிம மருந்து": [
+      "வேப்பெண்ணெய் 25ml/L",
+      "ட்ரைக்கோடெர்மா 5g/L"
+    ],
+    "தடுப்பு முறைகள்": "பாதிக்கப்பட்ட இலைகளை அகற்றவும்; காற்றோட்டத்தை மேம்படுத்தவும்."
+  },
+
+  "Crown_Gall": {
+    "type": "bacterial disease",
+    "fertilizer": "Apply low-nitrogen fertilizer to reduce gall growth",
+    "water": "Avoid excessive watering",
+    "medicine": [
+      "No effective chemical treatment",
+      "Disinfect pruning tools with 10% bleach"
+    ],
+    "organic_medicine": [
+      "Neem extract 40ml/L",
+      "Garlic extract 50ml/L"
+    ],
+    "prevention": "Avoid wounding roots; remove infected plants.",
+    "பெயர்": "கிரவுன் கால்நோய்",
+    "வகை": "பாக்டீரியா நோய்",
+    "உரம்": "குறைந்த நைட்ரஜன் உரம்",
+    "நீர்": "அதிக நீர்ப்பாய்ச்சலை தவிர்க்கவும்",
+    "மருந்து": [
+      "சரியான ரசாயன சிகிச்சை இல்லை",
+      "பிரூனிங் கருவிகளை கிருமி நீக்கவும்"
+    ],
+    "கரிம மருந்து": [
+      "வேப்ப சாறு 40ml/L",
+      "வெள்ளைப்பூண்டு சாறு 50ml/L"
+    ],
+    "தடுப்பு முறைகள்": "வேர் காயங்கள் ஏற்படாமல் பாதுகாக்கவும்; பாதிக்கப்பட்ட தாவரங்களை அகற்றவும்."
+  },
+
+  "Fruit_Rot": {
+    "type": "fungal disease",
+    "fertilizer": "Increase calcium and boron supply",
+    "water": "Avoid fruit wetness; irrigate at soil level",
+    "medicine": [
+      "Carbendazim 1g/L",
+      "Azoxystrobin 1ml/L"
+    ],
+    "organic_medicine": [
+      "Neem oil 20ml/L",
+      "Lactobacillus foliar spray"
+    ],
+    "prevention": "Harvest early, keep fruits dry, improve ventilation.",
+    "பெயர்": "பழ அழுகை",
+    "வகை": "பூஞ்சை நோய்",
+    "உரம்": "கால்சியம் + போரான் அதிகம் உள்ள உரம்",
+    "நீர்": "பழங்கள் நனையாமல் பார்த்துக்கொள்ளவும்",
+    "மருந்து": [
+      "கார்பென்டாஜிம் 1g/L",
+      "அசாக்ஸிஸ்ட்ரோபின் 1ml/L"
+    ],
+    "கரிம மருந்து": [
+      "வேப்பெண்ணெய் 20ml/L",
+      "லாக்டோபேசில்லஸ் தெளிப்பு"
+    ],
+    "தடுப்பு முறைகள்": "வேளாண் காற்றோட்டம் மேம்படுத்தவும்; பழங்களை உலர்ந்த நிலையில் வைத்திருக்கவும்."
+  },
+
+  "Leaf_Blight": {
+    "type": "fungal disease",
+    "fertilizer": "Balanced NPK with high potassium",
+    "water": "Avoid wet leaves; ensure soil drainage",
+    "medicine": [
+      "Mancozeb 2.5g/L",
+      "Propiconazole 1ml/L"
+    ],
+    "organic_medicine": [
+      "Neem oil 30ml/L",
+      "Trichoderma foliar spray"
+    ],
+    "prevention": "Remove infected leaves and avoid overcrowding.",
+    "பெயர்": "இலை பிளைட்",
+    "வகை": "பூஞ்சை நோய்",
+    "உரம்": "சமநிலை NPK + பொட்டாசியம்",
+    "நீர்": "இலைகள் நனையாமல் பார்த்துக்கொள்ளவும்",
+    "மருந்து": [
+      "மான்கோசெப் 2.5g/L",
+      "ப்ரோபிகோனாசோல் 1ml/L"
+    ],
+    "கரிம மருந்து": [
+      "வேப்பெண்ணெய் 30ml/L",
+      "ட்ரைக்கோடெர்மா தெளிப்பு"
+    ],
+    "தடுப்பு முறைகள்": "இலைகளை அகற்றவும்; அதிக அடர்த்தி நடவு தவிர்க்கவும்."
+  },
+
+  "Phytophthora_Root_Rot": {
+    "type": "fungal-like oomycete disease",
+    "fertilizer": "Increase organic content and apply phosphorus fertilizers",
+    "water": "Avoid waterlogging; improve drainage",
+    "medicine": [
+      "Metalaxyl 2g/L soil drench",
+      "Phosphonate trunk injection"
+    ],
+    "organic_medicine": [
+      "Neem cake 200kg/acre",
+      "Trichoderma 10g/kg soil"
+    ],
+    "prevention": "Avoid excessive irrigation; plant on raised beds.",
+    "பெயர்": "பைட்டாப்தோரா வேர் அழுகை",
+    "வகை": "ஊமிசீட் நோய்",
+    "உரம்": "கரிமம் + பாஸ்பரஸ் அதிகம்",
+    "நீர்": "நீர் தேங்காமல் பார்த்துக்கொள்ளவும்",
+    "மருந்து": [
+      "மெட்டலாக்சில் 2g/L",
+      "பாஸ்பனேட் தண்டு ஊசி"
+    ],
+    "கரிம மருந்து": [
+      "வேப்ப கேக் 200kg/acre",
+      "ட்ரைக்கோடெர்மா 10g/kg"
+    ],
+    "தடுப்பு முறைகள்": "உயர்த்தப்பட்ட படுக்கைகளில் நடவு செய்யவும்; நீர் கட்டுப்பாடு முக்கியம்."
+  },
+
+  "Scab": {
+    "type": "fungal disease",
+    "fertilizer": "Potassium-rich fertilizer to strengthen fruit skin",
+    "water": "Do not wet foliage; use drip irrigation",
+    "medicine": [
+      "Zineb 2g/L",
+      "Mancozeb 2.5g/L"
+    ],
+    "organic_medicine": [
+      "Neem oil 20ml/L",
+      "Sulfur dusting"
+    ],
+    "prevention": "Remove infected fruits, prune overcrowded canopy.",
+    "பெயர்": "ஸ்காப் நோய்",
+    "வகை": "பூஞ்சை நோய்",
+    "உரம்": "பொட்டாசியம் அதிகம் உள்ள உரம்",
+    "நீர்": "இலைகள் நனையாமல் டிரிப் நீர்ப்பாய்ச்சி",
+    "மருந்து": [
+      "ஜினெப் 2g/L",
+      "மான்கோசெப் 2.5g/L"
+    ],
+    "கரிம மருந்து": [
+      "வேப்பெண்ணெய் 20ml/L",
+      "சல்பர் தூள்"
+    ],
+    "தடுப்பு முறைகள்": "பாதிக்கப்பட்ட பழங்களை அகற்றவும்; அதிக அடர்த்தி கிளைகளை வெட்டவும்."
+  },
+
+  "Sooty_Mold": {
+    "type": "fungal surface mold",
+    "fertilizer": "Use micronutrients to boost leaf health",
+    "water": "Maintain clean water supply; avoid dust accumulation",
+    "medicine": [
+      "Potassium soap spray",
+      "Copper fungicide 2g/L"
+    ],
+    "organic_medicine": [
+      "Neem oil 25ml/L",
+      "Soap water spray"
+    ],
+    "prevention": "Control insects like aphids and scale insects.",
+    "பெயர்": "கருப்பு பூசணி பூஞ்சை",
+    "வகை": "மேல் பூஞ்சை நோய்",
+    "உரம்": "நுண்ணூட்டச்சத்து அதிகம் உள்ள உரம்",
+    "நீர்": "தூசி இல்லாமல் நீர் வழங்கவும்",
+    "மருந்து": [
+      "பொட்டாசியம் சோப்பு தெளிப்பு",
+      "காப்பர் பூஞ்சைநாசினி 2g/L"
+    ],
+    "கரிம மருந்து": [
+      "வேப்பெண்ணெய் 25ml/L",
+      "சோப்பு நீர் தெளிப்பு"
+    ],
+    "தடுப்பு முறைகள்": "ஆபிட்ஸ், ஸ்கேல் இன்செக்ட்ஸ் போன்றவற்றை கட்டுப்படுத்தவும்."
+  },
+
+  "Sunblotch_Viroid": {
+    "type": "viroid disease",
+    "fertilizer": "Apply balanced fertilizer; avoid excessive nitrogen",
+    "water": "Ensure consistent moderate watering",
+    "medicine": [
+      "No treatment available"
+    ],
+    "organic_medicine": [
+      "Not applicable"
+    ],
+    "prevention": "Use certified disease-free planting materials; remove infected trees.",
+    "பெயர்": "சன் பிளாட்ட்ஷ் வைய்ராய்ட்",
+    "வகை": "வைராய்ட் நோய்",
+    "உரம்": "சமநிலை NPK உரம்",
+    "நீர்": "ஒழுங்கையான மிதமான நீர்ப்பாய்ச்சி",
+    "மருந்து": [
+      "சிகிச்சை இல்லை"
+    ],
+    "கரிம மருந்து": [
+      "பயன்பாடு இல்லை"
+    ],
+    "தடுப்பு முறைகள்": "நோயில்லாத நாற்றுகளை மட்டுமே பயன்படுத்தவும்; பாதிக்கப்பட்ட மரங்களை அகற்றவும்."
+  },
+
+  "White_Powdery_Mildew": {
+    "type": "fungal disease",
+    "fertilizer": "Apply sulfur-based micronutrients and potassium",
+    "water": "Avoid humidity on foliage",
+    "medicine": [
+      "Sulfur spray 2g/L",
+      "Trifloxystrobin 0.5g/L"
+    ],
+    "organic_medicine": [
+      "Neem oil 25ml/L",
+      "Baking soda 5g/L + soap solution"
+    ],
+    "prevention": "Improve airflow; prune dense canopy.",
+    "பெயர்": "வெள்ளை தூள் பூஞ்சை",
+    "வகை": "பூஞ்சை நோய்",
+    "உரம்": "சல்பர் + பொட்டாசியம் அதிகம் உள்ள உரம்",
+    "நீர்": "அதிக ஈரப்பதம் தவிர்க்கவும்",
+    "மருந்து": [
+      "சல்பர் தெளிப்பு 2g/L",
+      "டிரிஃப்லாக்ஸிஸ்ட்ரோபின் 0.5g/L"
+    ],
+    "கரிம மருந்து": [
+      "வேப்பெண்ணெய் 25ml/L",
+      "பேக்கிங் சோடா 5g/L + சோப்பு நீர்"
+    ],
+    "தடுப்பு முறைகள்": "காற்றோட்டத்தை மேம்படுத்தவும்; அடர்த்தி கிளைகளை வெட்டவும்."
+  }
+}
